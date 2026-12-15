@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form · Go Server</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <span class="tag">POST /form</span>
+    <h1>Tell the server about you</h1>
+    <p>Go reads these fields with <code>r.FormValue()</code> and writes them back.</p>
+
+    <form method="POST" action="/form">
+      <label>
+        Name
+        <input name="name" type="text" autocomplete="name" required>
+      </label>
+      <label>
+        Address
+        <input name="address" type="text" autocomplete="street-address" required>
+      </label>
+      <button type="submit">Send to server</button>
+    </form>
+
+    <a class="back" href="/">Back to home</a>
+  </main>
+</body>
+</html>
